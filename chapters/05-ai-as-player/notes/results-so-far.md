@@ -11,7 +11,7 @@ All numbers below come directly from the M65 live demonstration (`~/zeroday-revi
 
 ### Per-Game Summary (12 Primary + 3 Replicate Games)
 
-Letters indicate PLA then ROC (`S` = scripted baseline `pla-idle` / `roc-586-tactical`; `J` = `pla-jarvis` / `roc-jarvis`). Day-31 `ashore` counts come from direct inspection of `CloseDayReport` in each slot's `record.json` (not published in M66's order-activity deck).
+Letters indicate PLA then ROC (`S` = scripted baseline `pla-idle` / `roc-586-tactical`; `J` = `pla-jarvis` / `roc-jarvis`). Day-31 `ashore` counts come from direct inspection of `CloseDayReport` in each slot's `record.json` (not published in M66's order-activity deck); full day-31 campaign outcomes (hulls sunk, airframes lost, hexes held, cargo delivered, and M17b baseline comparisons) are recorded in [outcomes.md](outcomes.md).
 
 | Slot | Seed | Pair | Role | PLA Orders (Active / Types) | ROC Orders (Active / Types) | Corrections (PLA / ROC) | Cutoffs | Generations | Day 31 Ashore (PLA / ROC) |
 |---:|---:|---|---|---:|---:|---:|---:|---:|---:|
@@ -61,5 +61,5 @@ From `ZeroDay - Jarvis and scripted play.html` (12 primary games):
    - Pending requests previously displayed `0` calls instead of `—`, and `replay` could omit cancellation reasons on interrupted runs; reproduced and fixed in `b66e3855` (PR `#1275` / `12c12dd3`).
    - Serial execution is slow: full 31-day Jarvis turns totaled roughly **1.0–1.7 hours per Jarvis seat** (~3,711–6,281 s across unrecovered full-game seats; slot 10 PLA recorded 47,699.3 s wall time due to an overnight 42,544.2 s operator pause/resume on day 20, where the actual request took 151.1 s).
    - Multi-slot intra-game concurrency (`#1280`) and permanent streaming reasoning trace support (`#1279`) remain open.
-4. **Unmeasured / out-of-scope**:
-   - **Play quality and campaign outcomes**: M66 explicitly drew **no conclusions about quality of play**. On the 3 seeds run, day-31 PLA battalions ashore (120–191 across Jarvis games vs. 135–166 in the 3 SS games, well within M17b's 40-seed scripted base range of 115–180, mean 147.9) cannot distinguish signal from dice/sampling noise (`[UNVERIFIED]`). Why PLA Jarvis issued zero `march` orders is likewise unexamined (`[UNVERIFIED]`).
+4. **Out-of-scope in M66 (preliminary outcomes tracked separately)**:
+   - **Play quality and campaign outcomes**: M66 itself explicitly drew **no conclusions about quality of play**. Preliminary day-31 outcomes across the 15 games—11 of 12 Jarvis games fall inside M17b's 40-seed scripted base range (`115–180`, mean `147.9`), with `14-1-SJ-replicate` at `191`, alongside wide seed-1 replicate swings (`−31` to `+23`)—are documented in [outcomes.md](outcomes.md); larger sweeps are needed to separate signal from dice/sampling noise (`[UNVERIFIED]` causal explanations). Why PLA Jarvis issued zero `march` orders is likewise unexamined (`[UNVERIFIED]`).

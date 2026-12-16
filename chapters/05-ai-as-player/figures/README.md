@@ -1,0 +1,27 @@
+# Chapter 5 Figures (`AI as Player: The Jarvis Trials`)
+
+Rendered 1920×1080 PNG exports of all slides from the Jarvis LLM-commander deck plus the three M17b scripted-commander slides copied from `ZeroDay sweeps.html`:
+
+- **`jarvis-slide-01.png` – `jarvis-slide-13.png`** (13 slides): [`ZeroDay - Jarvis and scripted play.html`](file:///var/home/qyfs/GoogleDrive/Presentations/ZeroDay%20sweeps/ZeroDay%20-%20Jarvis%20and%20scripted%20play.html) (text extract: [`presentations/zeroday-jarvis/slides.md`](../../../presentations/zeroday-jarvis/slides.md)). Compares Jarvis (LLM commander) against scripted play across 15 31-day games in Milestone 66.
+- **`sweeps-slide-29.png` – `sweeps-slide-31.png`** (3 slides): [`ZeroDay sweeps.html`](file:///var/home/qyfs/GoogleDrive/Presentations/ZeroDay%20sweeps/ZeroDay%20sweeps.html) slides 29–31 (text extract: [`presentations/zeroday-sweeps/slides.md`](../../../presentations/zeroday-sweeps/slides.md)), copied from [`chapters/04-ai-as-architect/figures/`](../../04-ai-as-architect/figures/). Shows the M17b baseline of single-order scripted commanders (40-seed paired sweeps).
+
+All 16 figures in this folder are self-generated HTML/CSS/SVG charts and tables derived from ZeroDay M17b, M65, and M66 game records; none contains external photographs or third-party copyrighted images.
+
+| Figure | Source Deck & Slide | Slide Title | One-Line Description | Image Credits & Rights |
+|---|---|---|---|---|
+| [jarvis-slide-01.png](jarvis-slide-01.png) | ZeroDay Jarvis, Slide 1 | The first Jarvis game had 483 orders. The scripted game had 4. | Compares M65 seed-1 order totals: 0/4 (scripted) vs. 170/313 (Jarvis-vs-Jarvis). | None (self-generated chart) |
+| [jarvis-slide-02.png](jarvis-slide-02.png) | ZeroDay Jarvis, Slide 2 | Jarvis was active on 338 of 372 mornings, the scripts on 26 | Active days out of 93 per player across all four player pairings and three seeds. | None (self-generated chart) |
+| [jarvis-slide-03.png](jarvis-slide-03.png) | ZeroDay Jarvis, Slide 3 | Jarvis submitted 170 to 388 PLA orders per game | PLA order counts by seed and opponent (ROC script vs. ROC Jarvis) against 0 scripted. | None (self-generated chart) |
+| [jarvis-slide-04.png](jarvis-slide-04.png) | ZeroDay Jarvis, Slide 4 | Jarvis submitted 129 to 309 more ROC orders than the script | Additional ROC orders submitted by Jarvis over the 4–5 order baseline script across 6 pairings. | None (self-generated chart) |
+| [jarvis-slide-05.png](jarvis-slide-05.png) | ZeroDay Jarvis, Slide 5 | Most repeated orders came back after a gap | Breakdown of Jarvis orders into first appearance, yesterday repeat, and returning after a gap. | None (self-generated chart) |
+| [jarvis-slide-06.png](jarvis-slide-06.png) | ZeroDay Jarvis, Slide 6 | Jarvis needed a second try on 50 of 372 mornings | Format-error correction counts across the 12 primary games (all 50 retries succeeded). | None (self-generated chart) |
+| [jarvis-slide-07.png](jarvis-slide-07.png) | ZeroDay Jarvis, Slide 7 | At the same seed, Jarvis totals changed by 45 to 91 orders | Order-count deltas across the three seed-1 repeat games under identical seeds and prompts. | None (self-generated chart) |
+| [jarvis-slide-08.png](jarvis-slide-08.png) | ZeroDay Jarvis, Slide 8 | PLA submissions with the ROC script | Backup table: full PLA order, type, repeat, and correction metrics against the ROC script. | None (self-generated table) |
+| [jarvis-slide-09.png](jarvis-slide-09.png) | ZeroDay Jarvis, Slide 9 | PLA submissions with Jarvis playing the ROC | Backup table: full PLA order, type, repeat, and correction metrics against ROC Jarvis. | None (self-generated table) |
+| [jarvis-slide-10.png](jarvis-slide-10.png) | ZeroDay Jarvis, Slide 10 | ROC submissions with the PLA script | Backup table: full ROC order, type, repeat, and correction metrics against the PLA script. | None (self-generated table) |
+| [jarvis-slide-11.png](jarvis-slide-11.png) | ZeroDay Jarvis, Slide 11 | ROC submissions with Jarvis playing the PLA | Backup table: full ROC order, type, repeat, and correction metrics against PLA Jarvis. | None (self-generated table) |
+| [jarvis-slide-12.png](jarvis-slide-12.png) | ZeroDay Jarvis, Slide 12 | PLA submissions in the three repeated pairings | Backup table: PLA primary vs. seed-1 repeat metrics across JS, SJ, and JJ pairings. | None (self-generated table) |
+| [jarvis-slide-13.png](jarvis-slide-13.png) | ZeroDay Jarvis, Slide 13 | ROC submissions in the three repeated pairings | Backup table: ROC primary vs. seed-1 repeat metrics across JS, SJ, and JJ pairings. | None (self-generated table) |
+| [sweeps-slide-29.png](sweeps-slide-29.png) | ZeroDay sweeps, Slide 29 | Two scripted commanders move the outcome by about 35 battalions | M17b commanders (1/3): PLA port-first armour (−36), ROC half anti-ship fire (+35), PLA south plan (−2). | None (self-generated chart) |
+| [sweeps-slide-30.png](sweeps-slide-30.png) | ZeroDay sweeps, Slide 30 | Marches by either side cost the PLA 9 to 10 battalions | M17b commanders (2/3): ROC reserves march (−10), PLA marches on ports/airfields (−9), PLA masses drops (−4). | None (self-generated chart) |
+| [sweeps-slide-31.png](sweeps-slide-31.png) | ZeroDay sweeps, Slide 31 | No air or fire-support commander moves the PLA by 2 battalions | M17b commanders (3/3): five air/fire-support scripted policies, all within ±2 battalions. | None (self-generated chart) |

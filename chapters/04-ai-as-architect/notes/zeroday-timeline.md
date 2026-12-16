@@ -1,6 +1,6 @@
 # ZeroDay Project Timeline
 
-Across 55 active days between **2026-09-24** and **2026-12-14**, ZeroDay (`/var/home/qyfs/Projects/ZeroDay`) accumulates **640 commits** on `main`, **596 pull requests** (566 merged, 29 closed, 1 open), **604 issues** (592 closed, 12 open), and **66 GitHub milestones** (54 closed, 12 open as of 2026-12-15). The repository comprises **764 tracked Python files** (241 in `core_engine/`, 383 in `tests/`, 62 in `tools/`), **100 tracked Markdown files** (`tools/gate/markdown_allowed.json`), and **13 dedicated phase design chapters** (`design/01-isr.md`–`13-mobilization.md`, with Phases 14–15 in `design/overview.md`).
+Across 55 active days between **2026-09-24** and **2026-12-14**, ZeroDay (`/var/home/qyfs/Projects/ZeroDay`) accumulates **640 commits** on `main`, **596 pull requests** (566 merged, 29 closed, 1 open), **604 issues** (592 closed, 12 open), and **66 GitHub milestones** (54 closed, 12 open as of 2026-12-15). The repository comprises **764 tracked Python files** (241 in `core_engine/`, 383 in `tests/`, 62 in `tools/`), **100 tracked Markdown files** (`tools/gate/markdown_allowed.json`), and **13 dedicated phase design chapters** (`design/01-isr.md`–`13-mobilization.md`, with Phases 14–15 in `design/overview.md`). In general terms, most commits carry Claude Code trailers, while later implementation owners and cross-family review seats spread across `pi`, `codex`, and `agy` (with local `Jarvis` handling scouting and blind fault generation; see [orchestration](orchestration.md)).
 
 ## Summary Counts
 

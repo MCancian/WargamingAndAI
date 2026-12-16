@@ -22,13 +22,20 @@ Replacing scripted wargame commanders with a local language model (`Jarvis`) ins
   - Jarvis was active on 338 of 372 primary mornings vs. 26 of 372 for scripts; submitted 1,625 PLA orders and 1,296 ROC orders (+129 to +309 ROC orders per game).
   - Used 6–7 of 8 PLA order types and all 3 ROC types (scripts used 0 and 1)—yet PLA Jarvis notably issued **zero `march` orders** across all 8 PLA-Jarvis games.
   - Repetition structure: 46.2% exact repeats (920 returning after a break, 430 matching yesterday), plus substantial seed-1 run-to-run variance (−67 to +91 orders) under identical seeds and prompts.
-- **Why M66 stopped at counting orders**: Distinguishing *activity* from *quality of play*, and why 3 seeds cannot separate campaign outcomes (120–191 PLA battalions ashore) from ZeroDay's baseline stochastic spread (115–180 across 40 seeds).
+- **Why M66 stopped at counting orders**: M66 deliberately tested whether Jarvis uses the order API and passed replay before attempting larger outcome sweeps, deferring play-quality judgments until more seeds exist.
 
-## Section 4: Failure Modes, Friction, and Lessons from Running Local Models
+## Section 4: Preliminary Campaign Outcomes vs. the Scripted Baseline
+- **What ZeroDay measures on day 31**: No win/loss verdict or culmination threshold (`design/overview.md`); campaigns run 31 fixed days and `CloseDayReport` counts surviving battalions ashore alongside sunk hulls, lost airframes, hexes held, and delivered cargo ([notes/outcomes.md](notes/outcomes.md)).
+- **Early results across the first 15 games**:
+  - `SS` seeds 1–3 (`159/91`, `135/102`, `166/97`) match M17b's `base` identically; 11 of 12 Jarvis runs fall inside M17b's 40-seed `base` range (`115–180` PLA ashore, mean `147.9`, SD `17.16`), with only `14-1-SJ-replicate` (`191`) above it, while all 12 stay inside ROC `base` (`85–105`).
+  - Early directional hints: `JS` (`pla-jarvis` alone) trailed `SS` in all 3 primary seeds (`−25, −15, −20` PLA ashore), whereas two `roc-jarvis` seed-1 games (`02-1-JJ-primary` `179`, `14-1-SJ-replicate` `191`) saw sharply fewer sunk hulls (`25` and `33` vs. `58`), echoing M17b's `roc-anti-ship-half` sensitivity (`+35.1`). PLA airframe losses (`131–216`) were lower in every Jarvis run than in `SS` (`220–249`).
+- **What 3 seeds can and cannot show**: Why 3 seeds cannot separate signal from scenario dice (`SD = 17.16`) or LLM sampling variance (`−31` to `+23` PLA ashore across seed-1 replicates)—yet still establish end-to-end feasibility, variance-sizing requirements, and concrete hypotheses for upcoming sweeps.
+
+## Section 5: Failure Modes, Friction, and Lessons from Running Local Models
 - **The `"fields"` wrapper bug**: All 61 invalid first replies across 496 live mornings were format errors, 56 of them caused by mimicking the prompt schema's `"fields"` nesting—and all 61 fixed on the single correction attempt.
 - **Reasoning budget exhaustion**: 15 length cutoffs in counted games (plus 1 excluded start), mostly returning empty content after spending all 32,768 tokens in hidden reasoning; how `recover.py` adapted the protocol without weakening validation.
 - **Operational realities**: Wall-clock cost (~1–1.7 hours per Jarvis seat per 31-day game), GPU sharing/interruption recovery (overnight `SIGSTOP`/`SIGCONT` hold on slot 10), and the need for operator visibility.
 
-## Section 5: What Comes Next (and Bridge to Chapter 6)
+## Section 6: What Comes Next (and Bridge to Chapter 6)
 - **Immediate engineering roadmap**: Closing `#1277`/PR `#1278`, shipping opt-in streaming reasoning traces (`#1279`, piloted in game 15) so humans can watch *why* the model chose orders, and concurrent seat/multi-game scheduling (`#1280`).
 - **From playing to evaluating and training**: Moving from "does Jarvis submit legal, varied orders?" to "does Jarvis play *well*?" (outcome sweeps, stronger models, diagnosing omissions like zero PLA marches), setting up Chapter 6 ("AI as trainer: AI adversaries").
