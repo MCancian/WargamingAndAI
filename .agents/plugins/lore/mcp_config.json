@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lore": {
+      "command": "lore",
+      "args": ["serve"],
+      "env": {
+        "ZLIB_ROOT": "/var/home/qyfs/Projects/lore-library"
+      }
+    }
+  }
+}
