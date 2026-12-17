@@ -16,6 +16,7 @@ Working status of each chapter. The arc and layout live in [README.md](README.md
 
 - Ch 4: model attribution in general terms; the chapter's spine is orchestration and cross-family review.
 - Ch 5: report campaign outcomes, framed as preliminary; more games are coming.
+- Drafting: one `chapter.md` per chapter; agent suggestions in bullets, USER's settled text in prose; Chicago notes; review only on request ([drafting](docs/drafting.md)).
 - Figures: deck slides are exported as PNGs into chapter `figures/`; flagged photos need rights clearance before publication.
 
 ## Open questions for USER
