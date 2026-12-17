@@ -20,14 +20,19 @@ A book about AI and wargaming that builds toward ZeroDay
 Each chapter folder holds:
 
 - `outline.md`: the chapter's argument, section by section.
-- `notes/`: research notes and drafts.
-- `sources/`: source summaries with citations.
+- `sources/`: source summaries, verification records, and chapter bibliography.
+- `notes/`: research notes and working material.
+- `proposals/`: section proposals written as nested bullet points ([drafting guide](docs/drafting.md)).
+- `drafts/`: approved prose drafts.
 - `figures/`: images and diagrams.
 
-Other folders:
+Other folders and root guides:
 
+- [CLAUDE.md](CLAUDE.md) ([AGENTS.md](AGENTS.md) symlink): repository rules, roles, and quick routing.
+- `docs/`: [sourcing guide](docs/sourcing.md) and [drafting workflow](docs/drafting.md).
+- `templates/`: [section proposal](templates/proposal.md) and [source note](templates/source-note.md) templates.
 - `presentations/`: inventory and extracts from `/var/home/qyfs/GoogleDrive/Presentations`.
-- `research/`: cross-chapter research, including lore library searches.
+- `research/`: cross-chapter research, including [lore setup](research/lore-setup.md).
 
 ## Plan
 
