@@ -1,0 +1,12 @@
+- Computing for language-model commanders decides whether doctrine can be trained into the commander or only handed to it.
+  - In hand: plain instruction, doctrine at hand, lessons from its own games, model and language.
+  - Step 1 answers once whether doctrine training changes play; Steps 2 and 3 make it a standing part of the work without stopping the games ([training capacity](../../chapters/05-ai-as-player/notes/doctrine-model.md#2-training-capacity)).
+  - Renting is far cheaper for a single run; owning pays when training, games and a staff of commanders run continuously and game records stay on the author's machine ([budget](notes/budget.md#gpus)).
+- Computing for a player trained by play decides how many games can be played, which is what turns anecdotes into measurements.
+  - A scripted campaign takes about 80 seconds of processor time; a language-model seat takes 1.0 to 1.7 hours `[verify]` ([decision models](../../chapters/05-ai-as-player/notes/decision-models.md)).
+  - In hand: a search over the settings of a scripted commander, in days.
+  - Step 1 lets training run around the clock without slowing the games; Step 2 produces the learned player; Step 3 is needed only for both sides learning together.
+  - This player finds the strongest play the rules allow and exposes the game's loopholes; it needs no texts and knows no doctrine unless anchored to a doctrinal commander.
+- Outside experts decide whether anyone should believe the result.
+  - No amount of computing shows that an AI plays as a PLA commander would; only people who study the PLA can judge that.
+  - Step 2 opens hand-written rules and the command system; Step 3 opens validation by a panel and human experts as Red.

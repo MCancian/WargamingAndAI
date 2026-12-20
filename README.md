@@ -32,6 +32,7 @@ Other folders and root guides:
 - `templates/`: [source note](templates/source-note.md) template.
 - `presentations/`: inventory and extracts from `/var/home/qyfs/GoogleDrive/Presentations`.
 - `research/`: cross-chapter research, including [lore setup](research/lore-setup.md).
+- `funding/`: grant proposals; [Smith Richardson Foundation](funding/smith-richardson/README.md).
 
 ## Plan
 
